@@ -7,3 +7,7 @@ The purpose of this wiki is to trace the research and development of a robotic a
 # Sizing
 The following is a list of robotic arm we want to mimic in terms of dimensions and capacity:
 * [AR4 robotic arm](https://www.anninrobotics.com/) 
+
+# Bench testing
+Benchmark KPI's:
+* 
