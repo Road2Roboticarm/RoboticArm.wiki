@@ -12,6 +12,7 @@ The following is a list of robotic arm we want to mimic in terms of dimensions a
 Benchmark KPI's - all to be evaluated w/ respect to nb. of cycles
 * Torque
 * Backlash
+* Noise
 
 Things to monitor
 * Temperature 
