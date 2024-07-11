@@ -9,5 +9,9 @@ The following is a list of robotic arm we want to mimic in terms of dimensions a
 * [AR4 robotic arm](https://www.anninrobotics.com/) 
 
 # Bench testing
-Benchmark KPI's:
-* 
+Benchmark KPI's - all to be evaluated w/ respect to nb. of cycles
+* Torque
+* Backlash
+
+Things to monitor
+* Temperature 
